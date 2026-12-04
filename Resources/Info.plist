@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
     <key>CFBundleDevelopmentRegion</key>
-    <string>ru</string>
+    <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>Пульс</string>
+    <string>Pulse</string>
     <key>CFBundleExecutable</key>
     <string>Pulse</string>
     <key>CFBundleIconFile</key>
@@ -14,14 +14,20 @@
     <string>local.systemmonitor.pulse</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>en</string>
+        <string>sv</string>
+        <string>ru</string>
+    </array>
     <key>CFBundleName</key>
-    <string>Пульс</string>
+    <string>Pulse</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
-    <string>1.0</string>
+    <string>1.1</string>
     <key>CFBundleVersion</key>
-    <string>1</string>
+    <string>2</string>
     <key>LSMinimumSystemVersion</key>
     <string>14.0</string>
     <key>NSHighResolutionCapable</key>

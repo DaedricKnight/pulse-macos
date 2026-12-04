@@ -85,8 +85,8 @@ struct MonitorText: Sendable {
         self.swedish = swedish
     }
 
-    static let appName = Self("Пульс", "Pulse", "Puls")
-    static let windowTitle = Self("Пульс — Системный монитор", "Pulse — System Monitor", "Puls — Systemövervakare")
+    static let appName = Self("Pulse", "Pulse", "Pulse")
+    static let windowTitle = Self("Pulse — Системный монитор", "Pulse — System Monitor", "Pulse — Systemövervakare")
     static let performance = Self("Производительность", "Performance", "Prestanda")
     static let resources = Self("Ресурсы", "Resources", "Resurser")
     static let energy = Self("Энергия", "Energy", "Energi")
@@ -188,7 +188,7 @@ struct MonitorText: Sendable {
     static let wattsValue = Self("%@ Вт", "%@ W", "%@ W")
     static let currentWattsHelp = Self("Средняя мощность CPU процесса за последний интервал измерения", "Average CPU power for this process over the last sampling interval.", "Processens genomsnittliga CPU-effekt under det senaste mätintervallet.")
     static let sessionEnergy = Self("За сеанс · мВт·ч", "Session · mWh", "Session · mWh")
-    static let sessionEnergyHelp = Self("Энергия CPU, учтённая с момента запуска «Пульса»", "CPU energy recorded since Pulse started.", "CPU-energi som har registrerats sedan Puls startades.")
+    static let sessionEnergyHelp = Self("Энергия CPU, учтённая с момента запуска Pulse", "CPU energy recorded since Pulse started.", "CPU-energi som har registrerats sedan Pulse startades.")
     static let gpuEnergyHelp = Self("Загрузка GPU в процентах за последний интервал", "GPU utilization during the last sampling interval.", "GPU-belastning under det senaste mätintervallet.")
     static let preventsSleep = Self("Мешает сну", "Prevents sleep", "Hindrar vila")
     static let preventsSleepHelp = Self("У процесса есть активный системный запрос, препятствующий сну", "The process has an active request to prevent system sleep.", "Processen har en aktiv begäran om att hindra systemet från att gå i vila.")

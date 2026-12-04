@@ -2,6 +2,16 @@
 
 Pulse is a native macOS system monitor built with SwiftUI. It shows live CPU, memory, disk, network, GPU, and battery statistics.
 
+[Download the latest Apple Silicon build](https://github.com/DaedricKnight/pulse-macos/releases/latest)
+
+## Screenshots
+
+| English · Performance | Svenska · Energi |
+| --- | --- |
+| ![Pulse performance dashboard in English](screenshots/pulse-en.png) | ![Pulse energy dashboard in Swedish](screenshots/pulse-sv.png) |
+
+The screenshots show sample readings.
+
 ## Features
 
 - One-minute charts for overall CPU and per-core utilization, memory and swap, disk and network throughput, and GPU activity.
@@ -19,7 +29,7 @@ With Xcode installed and selected as the active developer directory, run:
 
 ```sh
 ./build.sh
-open 'build/Пульс.app'
+open build/Pulse.app
 ```
 
 The script builds for the Mac's native architecture and signs the bundle locally. The prebuilt application is ad-hoc signed.

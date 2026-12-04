@@ -3,7 +3,7 @@ set -euo pipefail
 
 project="$(cd "$(dirname "$0")" && pwd)"
 build="$project/build"
-app="$build/Пульс.app"
+app="$build/Pulse.app"
 staged="$build/cache/PulseBundle"
 sdk="$(xcrun --sdk macosx --show-sdk-path)"
 architecture="$(uname -m)"
