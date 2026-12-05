@@ -62,7 +62,7 @@ struct ProcessSampler {
     private var previousTime: TimeInterval?
     private(set) var count: Int?
 
-    mutating func read() -> ProcessReadings {
+    mutating func read(logicalCores: Int) -> ProcessReadings {
         guard let pids = runningPIDs() else {
             previous.removeAll()
             previousTime = nil
@@ -72,6 +72,7 @@ struct ProcessSampler {
         count = pids.count
         let now = ProcessInfo.processInfo.systemUptime
         let elapsed = previousTime.map { now - $0 } ?? 0
+        let cores = Double(max(1, logicalCores))
 
         var current: [Int32: Counter] = [:]
         var loads: [ProcessLoad] = []
@@ -123,7 +124,8 @@ struct ProcessSampler {
                 }
             }
             guard let old = sameProcess, sampledAt > old.sampledAt, cpuTicks >= old.cpuTicks else { continue }
-            let usage = Double(cpuTicks - old.cpuTicks) / Double(sampledAt - old.sampledAt)
+            let availableTicks = Double(sampledAt - old.sampledAt) * cores
+            let usage = Double(cpuTicks - old.cpuTicks) / availableTicks
             if usage > 0 {
                 loads.append(ProcessLoad(pid: pid, name: name, fraction: usage))
             }

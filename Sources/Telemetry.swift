@@ -81,11 +81,12 @@ actor SystemSampler {
         let elapsed = previousTime.map { time - $0 }
         let currentCPU = cpuTicks(host)
         let cpu = cpuUtilization(previousCPU, currentCPU)
+        let logicalCores = currentCPU.isEmpty ? ProcessInfo.processInfo.activeProcessorCount : currentCPU.count
+        let processLoads = processSampler.read(logicalCores: logicalCores)
         let disks = diskCounters()
         let network = networkCounters()
         let diskSpeed = transfer(previousDisk, disks, elapsed: elapsed)
         let netSpeed = transfer(previousNetwork, network, elapsed: elapsed)
-        let processLoads = processSampler.read()
         let gpuProcessLoads = gpuProcessSampler.read()
 
         if metadataTime.map({ time - $0 >= 5 }) ?? true {

@@ -116,7 +116,7 @@ struct MonitorText: Sendable {
     static let twelveHourAxis = Self("12 ч", "12 h", "12 tim")
     static let now = Self("Сейчас", "Now", "Nu")
     static let dataView = Self("Вид данных %@", "%@ view", "Vy: %@")
-    static let cpuUsageHelp = Self("100% соответствует полной загрузке одного логического ядра", "100% is the full utilization of one logical core.", "100 % motsvarar full belastning på en logisk kärna.")
+    static let cpuUsageHelp = Self("100% соответствует полной загрузке всех логических ядер CPU.", "100% represents full utilization of all logical CPU cores.", "100 % motsvarar full belastning på alla logiska processorkärnor.")
     static let gpuUnavailable = Self("Драйвер не предоставил данные GPU по процессам", "The driver did not provide per-process GPU data.", "Drivrutinen gav inga GPU-data per process.")
     static let gpuUsageHelp = Self("GPU-время процесса за интервал измерения. При параллельной работе показатель может превысить 100%.", "GPU time for the process during the sampling interval. With parallel work this can exceed 100%.", "Processens GPU-tid under mätintervallet. Vid parallellt arbete kan värdet överstiga 100 %.")
     static let ram = Self("ОЗУ", "RAM", "RAM")
